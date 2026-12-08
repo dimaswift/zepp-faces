@@ -3,12 +3,12 @@
     "appId": 77777779,
     "appName": "FRACTONICA",
     "appType": "watchface",
-    "description": "Fractonica Saros 141 harmonic clock with solar reference",
+    "description": "Fractonica Helion clock: the Helion's name, its phase in two quinary glyphs and its wave (SPEC 3.0.0)",
     "icon": "preview_sb7.png",
     "vender": "Dimas",
     "version": {
-      "code": 1,
-      "name": "1.0.0"
+      "code": 2,
+      "name": "2.0.0"
     }
   },
   "configVersion": "v2",
